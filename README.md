@@ -4,7 +4,8 @@ This is a collection of examples using the [GeoND](https://geond.tech/) neural n
 
 ## Version 1.2
 ### geondpt for PyTorch
-- [Paraboloid neuron layers on Imagenet](https://github.com/GeoND-tech/GeoNDv1.2-Imagenet.git)
+- [Paraboloid neuron layers on WMT-ENFR](https://github.com/GeoND-tech/GeoNDv1.2-WMT-ENFR)
+- [Paraboloid neuron layers on Imagenet](https://github.com/GeoND-tech/GeoNDv1.2-Imagenet)
 - [Paraboloid neuron layers on TinyStories](https://github.com/GeoND-tech/GeoNDv1.2-TinyStories)
 - [Paraboloid neuron layers on CIFAR100](https://github.com/GeoND-tech/GeoNDv1.2-CIFAR100)
 
