@@ -2,6 +2,11 @@
 
 This is a collection of examples using the [GeoND](https://geond.tech/) neural network library. The examples are meant as proofs-of-concept and involve taking an existing repository and then using paraboloid neuron layers to either improve the results and/or make a smaller and faster model. If you are interested in trying out the library on your own datasets, please refer to the ["How to use"](https://geond.tech/geond-docs/) section of the documentation. You can find download instructions here: [https://geond.tech/download/](https://geond.tech/download/).
 
+## Experimental internal build
+### geondpt for PyTorch
+
+- [Modified linear layer gradients on WMT-ENFR](https://github.com/GeoND-tech/GeoND-gradmod-WMT-ENFR)
+
 ## Version 1.2
 ### geondpt for PyTorch
 - [Paraboloid neuron layers on WMT-ENFR](https://github.com/GeoND-tech/GeoNDv1.2-WMT-ENFR)
